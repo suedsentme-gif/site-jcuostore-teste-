@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>JC UP STORE</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#000;color:#fff}
+header{background:#111;padding:20px;text-align:center;position:sticky;top:0;z-index:100}
+header h1{color:#ff7a00;font-size:36px;display:inline-block;padding-bottom:6px;border-bottom:2px solid #fff}
+nav{margin-top:10px}
+nav button{background:none;border:none;color:#fff;margin:0 12px;font-weight:bold;font-size:16px;cursor:pointer}
+nav button:hover{color:#ff7a00}
+nav button.active{color:#ff7a00;border-bottom:2px solid #ff7a00}
+.banner{background:linear-gradient(135deg,#000,#111,#ff7a00);color:#fff;padding:80px 20px;text-align:center}
+.banner h2{font-size:38px;margin-bottom:10px;text-shadow:0 2px 6px rgba(0,0,0,.6)}
+.banner p{font-size:18px;opacity:.95}
+.section{display:none;padding:60px 20px;max-width:1100px;margin:auto}
+.section.active{display:block}
+.section h2{color:#ff7a00;text-align:center;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:#111;border:1px solid #ff7a00;border-radius:12px;padding:25px}
+footer{background:#111;text-align:center;padding:15px;margin-top:30px;font-size:14px}
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#25d366;color:#fff;padding:15px 18px;border-radius:50px;font-weight:bold;text-decoration:none;z-index:1000}
+
+/* Lista vertical de cards */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.list .card {
+  border:1px solid #ff7a00;
+  border-radius:12px;
+  padding:20px;
+  background:#111;
+}
+</style>
+</head>
+<body>
+
+<a class="whatsapp" href="https://wa.me/554891817190" target="_blank">💬 WhatsApp</a>
+
+<header>
+<h1><span style="letter-spacing:3px;">JC</span> <span style="color:#fff;">UP</span> <span style="letter-spacing:3px;">STORE</span></h1>
+<nav>
+<button onclick="showPage('home')">Home</button>
+<button onclick="showPage('assistencia')">Assistência</button>
+<button onclick="showPage('celulares')">Celulares</button>
+<button onclick="showPage('acessorios')">Acessórios</button>
+<button onclick="showPage('contato')">Contato</button>
+</nav>
+</header>
+
+<section id="home" class="section active">
+<div class="banner">
+<h2>Assistência Técnica & Loja de Celulares</h2>
+<p>Conserto profissional • Vendas • Acessórios premium</p>
+</div>
+
+<div style="max-width:1100px;margin:50px auto;display:flex;flex-direction:column;align-items:center;gap:30px">
+
+<div style="border:2px solid #ff7a00;border-radius:18px;padding:15px;display:flex;justify-content:center;margin:auto">
+  <div style="width:260px;height:460px;border-radius:14px;overflow:hidden;position:relative">
+    <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:#000;color:#fff;text-align:center;padding:20px">
+  <div>
+    <p style="font-size:16px;line-height:1.4">🎬 Vídeo de apresentação</p>
+    <p style="font-size:14px;color:#ccc;margin-top:10px">O Google Drive bloqueia reprodução direta nesta prévia.<br>Ao publicar o site, o vídeo funcionará normalmente.</p>
+    <a href="https://drive.google.com/file/d/1gvu9MrY2KRfezkbKODYBYRs4Xj6rR7tS/view" target="_blank"  style="display:inline-block;margin-top:15px;color:#ff7a00;font-weight:bold;text-decoration:none">▶ Assistir vídeo</a>
+  </div>
+</div>
+  </div>
+</div>
+
+<div>
+<h3 style="color:#ff7a00;font-size:26px;margin-bottom:15px">Especialistas em celulares</h3>
+<p style="font-size:17px;line-height:1.6">Troca de tela, bateria, conectores, venda de aparelhos e acessórios. Atendimento rápido, garantia e preço justo.</p>
+</div>
+
+</div>
+
+<h2 style="text-align:center;margin-top:60px">📍 Nossas Lojas</h2>
+<div class="grid" style="margin-top:30px">
+<div class="card">
+  <img src="https://i.ibb.co/zHP7NySK/IMG-20260130-WA0055.jpg" alt="Loja 1" style="width:100%;height:160px;object-fit:cover;border-radius:8px;margin-bottom:12px">
+  <h3>Loja 1</h3>
+  <p>Rua Vereador Osvaldo de Oliveira, 4125 - Centro, Palhoça</p>
+  <p style="font-size:14px;color:#ccc;margin-top:6px">📍 Segunda loja dentro do Mercado Koch</p>
+</div>
+<div class="card"><div style="width:100%;height:160px;background:#000;border:1px dashed #555;border-radius:8px;margin-bottom:12px;display:flex;align-items:center;justify-content:center;color:#777">FOTO DA LOJA</div><h3>Loja 2</h3><p>Rua João Ambrósio da Silva, 333 – Ipiranga</p></div>
+<div class="card"><img src="https://i.ibb.co/Zp30RdXj/IMG-20260130-WA0045.jpg" alt="Loja 3" style="width:100%;height:220px;object-fit:cover;object-position:50% 45%;border-radius:8px;margin-bottom:12px"><h3>Loja 3</h3><p>Rua Caetano Silveira de Matos, 2620 - Centro, Palhoça</p></div>
+<div class="card"><img src="https://i.ibb.co/dy5xn6G/IMG-20260130-WA0041.jpg" alt="Loja 4" style="width:100%;height:160px;object-fit:cover;border-radius:8px;margin-bottom:12px"><h3>Loja 4</h3><p>R. Antônio Jovita Duarte, 87 - Forquilhinhas</p><p style="font-size:14px;color:#ccc;margin-top:6px">📍 Loja localizada dentro do Mercado Bistek</p></div>
+<div class="card"><img src="https://i.ibb.co/cVQ8wwC/IMG-20260130-WA0040.jpg" alt="Loja 5" style="width:100%;height:220px;object-fit:cover;object-position:50% 40%;border-radius:8px;margin-bottom:12px"><h3>Loja 5</h3><p>Rua João Motta Espezim, 1355 - Saco dos Limões</p><p style="font-size:14px;color:#ccc;margin-top:6px">📍 Loja localizada no estacionamento do Pradão Atacadista</p></div>
+</div>
+</section>
+
+<section id="assistencia" class="section">
+<h2>🔧 Assistência Técnica</h2>
+<div class="list">
+  <div class="card"><h3>iPhone</h3><p>Troca de bateria: a partir de R$ 180</p></div>
+  <div class="card"><h3>Samsung</h3><p>Troca de bateria: a partir de R$ 150</p></div>
+  <div class="card"><h3>Xiaomi</h3><p>Troca de bateria: a partir de R$ 140</p></div>
+  <div class="card"><h3>Motorola</h3><p>Troca de bateria: a partir de R$ 130</p></div>
+</div>
+</section>
+
+<section id="celulares" class="section">
+<h2>📱 Celulares à Venda</h2>
+<div class="list">
+  <div class="card"><h3>iPhone 11</h3><p>128GB • R$ 1.900,00</p></div>
+  <div class="card"><h3>Samsung A14</h3><p>128GB • R$ 1.100,00</p></div>
+  <div class="card"><h3>Redmi Note 12</h3><p>128GB • R$ 1.250,00</p></div>
+</div>
+</section>
+
+<section id="acessorios" class="section">
+<h2>🛍️ Acessórios</h2>
+<div class="list">
+  <div class="card"><h3>Capinhas</h3><p>A partir de R$ 25,00</p></div>
+  <div class="card"><h3>Películas</h3><p>A partir de R$ 20,00</p></div>
+  <div class="card"><h3>Carregadores</h3><p>A partir de R$ 40,00</p></div>
+</div>
+</section>
+
+<section id="contato" class="section">
+<h2>📍 Nossas Lojas</h2>
+<div class="grid">
+<div class="card"><h3>Loja 1</h3><p>WhatsApp: 48 99806-6763</p></div>
+<div class="card"><h3>Loja 2</h3><p>WhatsApp: 48 99139-9378</p></div>
+<div class="card"><h3>Loja 3</h3><p>WhatsApp: 48 99181-7190</p></div>
+<div class="card"><h3>Loja 4</h3><p>WhatsApp: 48 98800-9439</p></div>
+<div class="card"><h3>Loja 5</h3><p>WhatsApp: 48 98848‑0224</p></div>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 JC UP STORE - Tecnologia que você confia</p>
+</footer>
+
+<script>
+function showPage(page){
+  const sections = document.querySelectorAll('.section');
+  const buttons = document.querySelectorAll('nav button');
+  sections.forEach(s => s.classList.remove('active'));
+  buttons.forEach(b => b.classList.remove('active'));
+  document.getElementById(page).classList.add('active');
+  document.querySelector(`nav button[onclick="showPage('${page}')"]`).classList.add('active');
+  window.scrollTo(0,0);
+}
+</script>
+
+</body>
+</html>
